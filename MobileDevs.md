@@ -11,3 +11,5 @@ Juan Hamón:
 Santiago Alejandro Chaparro Palacio:
 
 ![SantiagoChaparro](https://github.com/SantiagoChaparro.png)
+
+Soy un ingeniero de sistemas con enfasis en comunicación y redes. Estoy en noveno semestre y me encuentro actualmente realizando mi proyecto de grado. Nací en Fonseca, La Guajira y luego me mude a Valledupar, donde estudie primaria y bachillerato hasta que en el 2014 mi familia se mudó a Barranquilla. Allí termine mi bachillerato y en 2016 comencé mi carrera como ingeniero de sistemas en la Pontificia Universidad Javeriana, ya en Bogota. 
