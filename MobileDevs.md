@@ -14,7 +14,7 @@ Estudiante actualmente en noveno semestre de Ingeniería de sistemas en la unive
 
 ![BrandonnCruz](https://lh3.googleusercontent.com/fUKYcgD8zo7u4_k5urocn7PH5Ulj1qI59HRwgw7L9zcjXxdSi1I3NX8UVkIVPe50YH4qyNPbDYhbpnxuti65oPokCbRVuvdukAbyktzqRSLx6LNElDmTB2WGh5nDTyt2MoWcjSd8bQ=w2400)
 
-Nací en Bogotá el 30 de Julio de 1998 en una familia entre rola y llanera. En 2015 terminé mi bachillerato en el colegio Francisco Javier Matiz I.E.D. en donde además recibí una educación media con énfasis en humanidades. Al siguiente año, motivado por la parte de informática que había conocido gracias a mi padre, ingresé en la Pontificia Universidad Javeriana, en donde me encuentro cursando noveno semestre de Ingeniería de Sistemas.
+Nací en Bogotá el 30 de Julio de 1998 en una familia entre rola y llanera. En 2015 terminé mi bachillerato en el colegio Francisco Javier Matiz I.E.D. en donde además recibí educación media con énfasis en humanidades. Al siguiente año, motivado por la parte de informática que había conocido gracias a mi padre, ingresé en la Pontificia Universidad Javeriana, en donde me encuentro cursando noveno semestre de Ingeniería de Sistemas.
 
 **Juan Hamón:**
 
