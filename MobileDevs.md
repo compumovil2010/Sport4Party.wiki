@@ -4,6 +4,8 @@ Nombre del proyecto: Sports4Party
 Integrantes:
 Diego Gerardo Barajas Suarez:
 
+![barajas-d](https://photos.google.com/photo/AF1QipP9E-mBhtW2_Alyp9JsxHxbaod6NFlWhdhW-4qr)
+
 Brandonn Andrés Cruz López:
 
 Juan Hamón:
