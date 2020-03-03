@@ -1,5 +1,5 @@
 Diagrama de casos de uso:
-[DiagramaCasosUso](https://photos.app.goo.gl/wHFgWRsfyecbybzq9)
+![DiagramaCasosUso](https://photos.app.goo.gl/wHFgWRsfyecbybzq9)
 
 Diagrama de clases:
 [DiagramaClases](https://photos.app.goo.gl/p67hj78Nx1e53isu6)
