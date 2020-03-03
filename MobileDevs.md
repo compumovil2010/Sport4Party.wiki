@@ -10,7 +10,7 @@ Brandonn Andrés Cruz López:
 
 Juan Hamón:
 
-![juan-hamon](https://github.com/juan-hamon.png)
+![juan-hamon](https://github.com/barajas-d.png)
 
 Ingeniero de Sistemas en sexto semestre en la Pontificia Universidad Javeriana. Nací en Bogotá y llevo viviendo allí desde entonces, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome del mismo en el año 2017. Mi colegio me permitió ver una materia de universidad estando en grado 11 y fue con eso que me adentré al mundo de la ingeniería de sistemas, viendo la materia de pensamiento algorítmico; a partir de entonces, empecé mi estudio dentro de la universidad Javeriana. 
 
