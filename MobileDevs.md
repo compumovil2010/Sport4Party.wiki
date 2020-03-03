@@ -8,6 +8,8 @@ Brandonn Andrés Cruz López:
 
 Juan Hamón:
 
+![juan-hamon](https://github.com/juan-hamon.png)
+
 Santiago Alejandro Chaparro Palacio:
 
 ![SantiagoChaparro](https://github.com/SantiagoChaparro.png)
