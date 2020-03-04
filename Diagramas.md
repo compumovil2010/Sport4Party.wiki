@@ -4,5 +4,8 @@ Diagrama de casos de uso:
 Diagrama de clases:
 ![DiagramaClases](https://lh3.googleusercontent.com/KSiGFEuxav9laZCS7qWOtdHkYFLzwa1Ml76jNpjGhRMk7Ob-Hn2pNNArZ3MB7aSpn_ghOoAf6Pi-pnO7WjaF2nGmR7nfMP4DaWe_b5mhJZYB2CdVkCmuC5jHYrNa0xA_7rYmRz-SMw=w2400)
 
+Link presentación:
+[presentacion](https://docs.google.com/presentation/d/1wLe73oqlDoaZEg_6q4DC-mG_J76BUhKItjdZ11yCZgA/edit?usp=sharing)
+
 Link mockups:
 [MarvelApp](https://marvelapp.com/a70589d)
