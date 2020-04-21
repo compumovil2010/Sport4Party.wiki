@@ -2,12 +2,15 @@ Diagrama de casos de uso:
 [[/imagenes/Casos de uso.png|ALT TEXT]]
 
 Diagrama de clases:
-[Diseño](documentos/diseno.pdf "ALT TEXT")
+[[/imagenes/Sport4party.png|ALT TEXT]]
+
+NOTA: Abrir los documentos PDF con Chrome para mejor visualización.
 
 Presentación
-[presentacion](https://docs.google.com/presentation/d/1wLe73oqlDoaZEg_6q4DC-mG_J76BUhKItjdZ11yCZgA/edit?usp=sharing)
+[Presentacion](documentos/Proyecto CM.pdf "ALT TEXT")
 
 Mockups:
-[MarvelApp](https://marvelapp.com/a70589d)
+[Presentacion](documentos/mockups.pdf "ALT TEXT")
 
 Diseño:
+[Presentacion](documentos/diseno.pdf "ALT TEXT")
