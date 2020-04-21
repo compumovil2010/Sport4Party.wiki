@@ -7,7 +7,7 @@ Diagrama de clases:
 NOTA: Abrir los documentos PDF con Chrome para mejor visualización.
 
 Presentación
-[Presentacion](documentos/Proyecto CM.pdf "ALT TEXT")
+[Presentacion](documentos/Proyecto_CM.pdf "ALT TEXT")
 
 Mockups:
 [Presentacion](documentos/mockups.pdf "ALT TEXT")
