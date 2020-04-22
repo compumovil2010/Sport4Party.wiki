@@ -10,7 +10,7 @@ NOTA: Abrir los documentos PDF con Chrome para mejor visualización.
 [Presentacion](documentos/Proyecto_CM.pdf "ALT TEXT")
 
 ## Mockups:
-[Presentacion](documentos/mockups.pdf "ALT TEXT")
+[Mockups](documentos/mockups.pdf "ALT TEXT")
 
 ## Diseño:
-[Presentacion](documentos/diseno.pdf "ALT TEXT")
+[Diseño](documentos/diseno.pdf "ALT TEXT")
