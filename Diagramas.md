@@ -14,3 +14,6 @@ NOTA: Abrir los documentos PDF con Chrome para mejor visualización.
 
 ## Diseño:
 [Diseño](documentos/diseno.pdf "ALT TEXT")
+
+## Presentación de la entrega final
+[PresentacionFinal](documentos/Presentacion final.pdf "ALT TEXT")
